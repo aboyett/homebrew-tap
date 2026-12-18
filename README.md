@@ -25,3 +25,4 @@ step is only needed if you want to pin the URL.)
 | Cask | Description |
 | --- | --- |
 | [open-interpreter](Casks/open-interpreter.rb) | Open Interpreter — coding agent for open models (OpenAI Codex fork) |
+| [orca-linux](Casks/orca-linux.rb) | Orca — IDE for orchestrating AI coding agents across terminals and worktrees (Linux AppImage, unpacked) |
