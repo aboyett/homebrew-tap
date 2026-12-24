@@ -28,7 +28,7 @@ class Smolvm < Formula
       sha256 "d1e9c4d39cb42ad2f6f1b6bc328c2c106d82082942133c031253a681829f7ec1"
     end
 
-    # The Linux libkrun.so.1 ships without a RUNPATH, so smolvm-bin can't find
+    # The Linux libkrun.so.2 ships without a RUNPATH, so smolvm-bin can't find
     # its bundled libs or Homebrew's libbz2 at startup (reported as
     # "libbz2.so.1.0 => not found" on Fedora). Patch the rpath at install time.
     depends_on "patchelf" => :build
@@ -46,7 +46,7 @@ class Smolvm < Formula
     return unless OS.linux?
 
     system "patchelf", "--set-rpath", "#{libexec}/lib:#{HOMEBREW_PREFIX}/lib",
-                       libexec/"lib/libkrun.so.1"
+                       libexec/"lib/libkrun.so.2"
   end
 
   # The release tarball's dylibs are already self-contained (@rpath / @loader_path
