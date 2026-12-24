@@ -19,6 +19,7 @@ step is only needed if you want to pin the URL.)
 | --- | --- |
 | [pd-power-monitor](Formula/pd-power-monitor.rb) | pd-power-monitor — USB-C Power Delivery wattage and battery tray indicator (installs `power-monitor`) |
 | [microsandbox](Formula/microsandbox.rb) | microsandbox — lightweight VMs in milliseconds from SDKs (installs `msb`) |
+| [smol](Formula/smol.rb) | smol — the agent's computer: branchable microVMs (installs `smol`) |
 | [smolvm](Formula/smolvm.rb) | smolvm — branchable microVMs for AI agents (installs `smolvm`) |
 
 ## Available casks
