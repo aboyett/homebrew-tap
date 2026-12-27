@@ -1,9 +1,9 @@
 cask "orca-linux" do
   arch arm: "-arm64"
 
-  version "1.4.313"
-  sha256 arm64_linux:  "edc2eb583f548c24fd09ce61c40bb0bb6990347f61736df6b616839f9994b905",
-         x86_64_linux: "280d0fbf7e77921cd923b10528c0281a5415d3db15b9a3bfa8582971806448ff"
+  version "1.4.324"
+  sha256 arm64_linux:  "d6cd7a1a45ac7669e11661b379ba0459ca6f709138b37256d9a2c323e276cb9e",
+         x86_64_linux: "22781aeef062e3079dbe8e72f9f3cf3c94ceed8256ae46c53763ca57e36edfd3"
 
   url "https://github.com/stablyai/orca/releases/download/v#{version}/orca-linux#{arch}.AppImage"
   name "Orca"
